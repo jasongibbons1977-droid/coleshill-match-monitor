@@ -203,11 +203,14 @@
       ],
       "score": "Coleshill Town 2-2 Long Eaton United",
       "matchday": true
+    },
+    "596534": {
+      "kickoff": "19:45:00"
     }
   },
   "fixtures": {
-    "at": "2026-11-27T19:44:44.564370+00:00",
-    "date": "2026-11-27",
+    "at": "2026-11-30T23:50:00.420883+00:00",
+    "date": "2026-11-30",
     "rows": [
       {
         "id": "582178",
@@ -404,18 +407,18 @@
       {
         "id": "582397",
         "date": "2026-11-28",
-        "time": "15:00:00",
+        "time": null,
         "url": "https://www.footballwebpages.co.uk/match/2026-2027/northern-premier-league-midlands-division/coleshill-town/afc-rushden-and-diamonds/582397",
-        "title": "Coleshill Town v AFC Rushden & Diamonds",
-        "listing": "3pm"
+        "title": "Coleshill Town 1-1 AFC Rushden & Diamonds",
+        "listing": "(0)1 - 1(1)"
       },
       {
         "id": "596534",
         "date": "2026-11-30",
-        "time": "19:45:00",
+        "time": null,
         "url": "https://www.footballwebpages.co.uk/match/2026-2027/birmingham-senior-cup/coleshill-town/coventry-united/596534",
-        "title": "Coleshill Town v Coventry United",
-        "listing": "7.45pm"
+        "title": "Coleshill Town 4-0 Coventry United",
+        "listing": "(1)4 - 0(0)"
       },
       {
         "id": "582416",
